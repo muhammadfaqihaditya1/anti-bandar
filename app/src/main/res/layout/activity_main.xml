@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ios_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Anti Bandar"
+                android:textColor="@color/ios_label"
+                android:textSize="32sp"
+                android:textStyle="bold"/>
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/swDarkMode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dark"
+                android:textColor="@color/ios_secondary"/>
+        </LinearLayout>
+
+        <!-- Kartu Statistik + Progress Milestone -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_ios_card"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:id="@+id/tvBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Badge: Pemula (0 Hari)"
+                android:textColor="@color/ios_green"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_ios_pill_green"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="5dp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvStreak"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 Hari Bebas"
+                android:textColor="@color/ios_label"
+                android:textSize="28sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvSaved"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Uang terselamatkan: Rp0"
+                android:textColor="@color/ios_secondary"
+                android:textSize="15sp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="10dp"/>
+
+            <ProgressBar
+                android:id="@+id/pbMilestone"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="8dp"
+                android:max="100"
+                android:progress="0"
+                android:progressDrawable="@drawable/bg_ios_progress"/>
+
+            <TextView
+                android:id="@+id/tvMilestoneHint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Target berikutnya: 1 Hari (tap badge untuk detail)"
+                android:textColor="@color/ios_secondary"
+                android:textSize="12sp"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="14dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnPlusDay"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="46dp"
+                    android:paddingVertical="10dp"
+                    android:maxLines="1"
+                    android:layout_weight="1"
+                    android:text="+1 Hari"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/bg_ios_btn_blue"
+                    android:layout_marginEnd="8dp"/>
+
+                <Button
+                    android:id="@+id/btnReset"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="46dp"
+                    android:paddingVertical="10dp"
+                    android:maxLines="1"
+                    android:layout_weight="1"
+                    android:text="Reset"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ios_label"
+                    android:background="@drawable/bg_ios_btn_gray"
+                    android:layout_marginStart="8dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Kartu Preset Rupiah & Active Urge Sheet Trigger -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_ios_card"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:layout_marginBottom="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:id="@+id/chip25k"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="25rb"
+                    android:textColor="@color/ios_blue"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_ios_chip"
+                    android:paddingVertical="7dp"
+                    android:layout_marginEnd="6dp"/>
+
+                <TextView
+                    android:id="@+id/chip50k"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="50rb"
+                    android:textColor="@color/ios_blue"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_ios_chip"
+                    android:paddingVertical="7dp"
+                    android:layout_marginEnd="6dp"/>
+
+                <TextView
+                    android:id="@+id/chip100k"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="100rb"
+                    android:textColor="@color/ios_blue"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_ios_chip"
+                    android:paddingVertical="7dp"
+                    android:layout_marginEnd="6dp"/>
+
+                <TextView
+                    android:id="@+id/chip250k"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="250rb"
+                    android:textColor="@color/ios_blue"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_ios_chip"
+                    android:paddingVertical="7dp"/>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etDailyDeposit"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_ios_input"
+                android:hint="Nominal harian (mis. 50.000)"
+                android:inputType="number"
+                android:paddingHorizontal="14dp"
+                android:textColor="@color/ios_label"
+                android:textColorHint="@color/ios_secondary"
+                android:layout_marginBottom="12dp"/>
+
+            <Button
+                android:id="@+id/btnPanic"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:paddingVertical="11dp"
+                android:maxLines="1"
+                android:text="Tahan Urge (Jeda 5 Menit)"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_ios_btn_panic"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:id="@+id/tvPanicTimer"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Siap dipakai"
+                    android:textColor="@color/ios_secondary"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:id="@+id/btnOpenGuide"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Buka Mode Jeda"
+                    android:textColor="@color/ios_blue"
+                    android:textSize="13sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Kartu Catatan & Riwayat Interaktif -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_ios_card"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Catatan pemicu / evaluasi hari ini..."
+                android:textColor="@color/ios_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp"/>
+
+            <EditText
+                android:id="@+id/etNote"
+                android:layout_width="match_parent"
+                android:layout_height="96dp"
+                android:background="@drawable/bg_ios_input"
+                android:gravity="top|start"
+                android:hint="Tulis catatan singkat..."
+                android:inputType="textMultiLine"
+                android:padding="14dp"
+                android:textColor="@color/ios_label"
+                android:textColorHint="@color/ios_secondary"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="14dp">
+
+                <Button
+                    android:id="@+id/btnSaveNote"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="46dp"
+                    android:paddingVertical="10dp"
+                    android:paddingHorizontal="6dp"
+                    android:maxLines="1"
+                    android:textSize="13sp"
+                    android:layout_weight="1"
+                    android:text="Simpan Catatan"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/bg_ios_btn_blue"
+                    android:layout_marginEnd="8dp"/>
+
+                <Button
+                    android:id="@+id/btnCopyHistory"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:minHeight="46dp"
+                    android:paddingVertical="10dp"
+                    android:paddingHorizontal="6dp"
+                    android:maxLines="1"
+                    android:textSize="13sp"
+                    android:layout_weight="1"
+                    android:text="Salin Riwayat"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ios_label"
+                    android:background="@drawable/bg_ios_btn_gray"
+                    android:layout_marginStart="8dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Riwayat Catatan (tap untuk salin)"
+                android:textColor="@color/ios_secondary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:id="@+id/containerHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+            <TextView
+                android:id="@+id/tvHistoryList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Belum ada catatan tersimpan."
+                android:textColor="@color/ios_secondary"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

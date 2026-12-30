@@ -1,0 +1,12 @@
+.gradle/
+build/
+app/build/
+gradle-8.9/
+gradle-bin.zip
+gradle/wrapper/
+gradlew
+gradlew.bat
+local.properties
+*.apk
+*.bak
+*.log

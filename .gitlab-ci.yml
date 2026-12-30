@@ -1,0 +1,15 @@
+image: mingc/android-build-box:latest
+
+stages:
+  - build
+
+build_debug_apk:
+  stage: build
+  script:
+    - if [ -f "./gradlew" ]; then chmod +x ./gradlew; fi
+    - gradle assembleDebug --no-daemon
+  artifacts:
+    name: "anti-bandar-debug-apk"
+    paths:
+      - app/build/outputs/apk/debug/app-debug.apk
+    expire_in: 7 days
